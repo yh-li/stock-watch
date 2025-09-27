@@ -1,0 +1,5 @@
+node_modules/
+dis/
+storybook-static/
+.evn
+.DS_Store
